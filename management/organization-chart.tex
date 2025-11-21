@@ -14,13 +14,15 @@
 
 \begin{document}
 
+\section*{Soil Kingdom - Rôles des membres}
+
 \begin{figure}[h!]
     \begin{tikzpicture}
-        \node (A) [role, align=center] at (-5,-2) {\textbf{RABEHI Khalis} \\ \textit{Hardware / IoT software}};
-        \node (B) [role, align=center] at (5,-2) {\textbf{DUGOURD Clement} \\ \textit{Hardware}};
-        \node (C) [role, align=center] at (-5,-4) {\textbf{FERNANDES Matteo} \\ \textit{Network / Server}};
-        \node (D) [role, align=center] at (5,-4) {\textbf{RANDON Noan} \\ \textit{Mobile software}};
-        \node (E) [role, align=center] at (5,-6) {\textbf{DE LA FUENTE Axel} \\ \textit{IoT software}};
+        \node (A) [role, align=center] at (-5,-2) {\textbf{DUGOURD Clément} \\ \textit{Hardware}};
+        \node (B) [role, align=center] at (5,-2) {\textbf{RABEHI Khalis} \\ \textit{Hardware \& Software IoT}};
+        \node (C) [role, align=center] at (-5,-4) {\textbf{FERNANDES Mattéo} \\ \textit{Serveur \& Réseau}};
+        \node (D) [role, align=center] at (5,-4) {\textbf{DE LA FUENTE Axel} \\ \textit{Software IoT}};
+        \node (E) [role, align=center] at (-5,-6) {\textbf{RANDON Noan} \\ \textit{App. mobile \& Impression 3D}};
         
         \coordinate (midtop) at (0,-2);
         \coordinate (midbottom) at (0,-6);
@@ -30,16 +32,48 @@
         \draw (B.west) -- (midtop);
         \draw (C.east) -- (0,-4);
         \draw (D.west) -- (0,-4);
-        \draw (E.west) -- (0,-6);
+        \draw (E.east) -- (0,-6);
 
     \end{tikzpicture}
-    \caption{Soil Kingdom - Rôles des membres}
+    \caption{Organigramme}
     \label{orga-sis}
 \end{figure}
 
-\end{document}
+\section*{Détails des responsabilités}
 
-%% 2 hardware
-%% 1 soft server
-%% 1 software IoT
-%% 1 software mobile
+\subsubsection*{Clément - Hardware}
+
+\begin{itemize}
+  \item Montage des composants électroniques.
+  \item Réalisation du câblage et tests matériels.
+\end{itemize}
+
+\subsubsection*{Khalis - Hardware \& Software IoT}
+
+\begin{itemize}
+  \item Montage des capteurs.
+  \item Lecture des capteurs et transmission des données jusqu'à la passerelle.
+\end{itemize}
+
+\subsubsection*{Axel - Software IoT}
+
+\begin{itemize}
+  \item Communication entre les cartes et le serveur (LoRa/LoRaWAN).
+  \item Gestion des données envoyées/reçues par le device.
+\end{itemize}
+
+\subsubsection*{Mattéo - Serveur \& Réseau}
+
+\begin{itemize}
+  \item Stockage et traitement des données IoT. (LoRaWAN \& Queuing)
+  \item Gestion du backend. (Base de données et API)
+\end{itemize}
+
+\subsubsection*{Noan - App. Mobile \& Impression 3D}
+
+\begin{itemize}
+  \item Développement de l’application mobile.
+  \item Impression 3D des boîtiers pour les capteurs. 
+\end{itemize}
+
+\end{document}
