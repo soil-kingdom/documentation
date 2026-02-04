@@ -17,3 +17,7 @@ _check_ `security.md#Basic-security` _for more details about whats should be imp
 
 _check_ `security.md#Advanced-security` _for more details about whats should be implemented._
 
+## 4. Test 
+
+- [] Create test for API and mobile app executed in the CI/CD pipeline
+- [] Create test executed locally for node and hub communication test and other type of test in arduino card. 
