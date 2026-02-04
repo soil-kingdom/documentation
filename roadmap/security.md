@@ -1,9 +1,4 @@
-# Hub Security
-
-### Main Hub specs
-
-- MKR 1010 WiFi
-- LoRa radio
+# Security
 
 ## Basic security
 
@@ -20,6 +15,12 @@
 - [ ] Use `WiFiSSLClient` instead of `WiFiClient`
 - [ ] Add API key auth
 - [ ] Reject any unauthenticated requests from API
+
+**HTTPS (API -> MobileApp):**
+
+- [ ] Enforce https (certif)
+- [ ] User data should be encrypted
+- [ ] Use token authorization
 
 ## LoRa advanced security
 
