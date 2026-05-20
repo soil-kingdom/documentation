@@ -14,14 +14,16 @@ Welcome to the technical documentation hub for the Soil Kingdom project.
 | **Hub Firmware** | [hub-firmware](https://gitlab.isima.fr/soil-kingdom/hub-firmware) | Hub firmware. |
 | **Mobile App** | [mobile-app](https://gitlab.isima.fr/soil-kingdom/mobile-app) | Mobile application. |
 | **CI/CD Common** | [cicd-common](https://gitlab.isima.fr/soil-kingdom/cicd-common) | Shared CI/CD configurations. |
+| **Core Lib Arduino** | [core-lib-arduino](https://gitlab.isima.fr/soil-kingdom/core-lib-arduino.git) | Shared common code for Firmware. |
 
 ## 📚 Documentation Index
 
 ### 🚀 Development Processes
 
-*   **[Development Workflow](development-workflow.md)**: Git strategies, CI/CD pipelines, and deployment rules.
-*   **[Conventional Commits](conventional-commits.md)**: Guidelines for writing clear commit messages.
+*   **[Development Workflow](/documentation/development-workflow.md)**: Git strategies, CI/CD pipelines, and deployment rules.
+*   **[Conventional Commits](/documentation/conventional-commits.md)**: Guidelines for writing clear commit messages.
+*   **[Continuous Integration - Continuous Deployment](/documentation/ci-cd.md)**:  Continuous integration and continuous deployment workflows for all projects.
 
 ### 📅 Project Management
 
-*   **[Management & Sprints](project-management.md)**: ScrumBan methodology, sprint schedules, and Kanban board usage.
+*   **[Management & Sprints](/documentation/project-management.md)**: ScrumBan methodology, sprint schedules, and Kanban board usage.

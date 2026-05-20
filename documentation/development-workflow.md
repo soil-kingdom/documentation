@@ -29,8 +29,7 @@ All branches must follow this naming convention:
 This workflow is a simplified version of Git Flow tailored for our projects.
 
 *   **`master`**: Stable branch. Code here MUST be valid and ready to be deployed to production or ready to be flashed on hardware (Arduino) for `hub-firmware` and `node-firmware`.
-*   **`develop`**: Main integration branch for ongoing development.
-*   **`feat/...`**: Feature branches created from `develop` and merged back into `develop`.
+*   **`feat/...`**: Feature branches created from `develop` and merged back into `master`.
 
 <img src="img/git-flow.png" alt="Git Flow" />
 
@@ -46,24 +45,24 @@ This workflow is a simplified version of Git Flow tailored for our projects.
 4. CI Pipeline runs automatically:
    - Build
    - Test
-   - Others (Sonar, Lint, Preparation, etc.)
+   - Others (Lint, Preparation, etc.)
    ↓
 5. Code review + test results
    ↓
-6. Merge into develop
+6. Merge into master
    ↓
 7. Full pipeline runs:
    - All previous steps
-   - Deploy to master (automatic)
+   - Sonar, etc.
    ↓
 8. Tests on dev environment (master)
 
 --- STOP HERE for `hub-firmware` and `node-firmware` ---
 
     ↓
-9. Create a tag
+9. Run manually the deploy job
     ↓
-10. Deploy to prod (automatic)
+10. Deploy to prod 
 ```
 
 **Pipeline Visualization:**
@@ -76,8 +75,8 @@ This workflow is a simplified version of Git Flow tailored for our projects.
 | **dev**     | `master`       | Automatic       |
 | **prod**    | `tags`         | Tag             |
 
-### B. Documentation & CI/CD Common
-**Projects**: `documentation`, `cicd-common`
+### B. Documentation & CI/CD Common && Core Lib Arduino
+**Projects**: `documentation`, `cicd-common`, `core-lib-arduino`
 
 #### Git Strategy
 A simplified flow for maintenance.
